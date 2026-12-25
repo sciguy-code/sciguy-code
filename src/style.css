@@ -425,6 +425,16 @@ h3 {
   font: 11px/1.6 var(--mono);
   color: var(--muted);
 }
+.experience {
+  border-top: 1px solid var(--line);
+}
+.experience h3 {
+  font-size: 25px;
+}
+.employment {
+  margin-top: 3px;
+  color: var(--green);
+}
 .about,
 .contact {
   background: #0d1310;
