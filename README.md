@@ -19,6 +19,7 @@ sophomore IT undergrad at IIEST Shibpur. i work mostly in **C/C++**.
 
 | project | what it is |
 |---|---|
+| [event-guide](https://github.com/sciguy-code/event-guide) | admission queue and seat reservation engine |
 | [mini-search-engine](https://github.com/sciguy-code/mini-search-engine) | text based search engine in c++ |
 | [CoinVault](https://github.com/sciguy-code/coinvault) | Crypto Portfolio Tracker REST API |
 | [lumina](https://github.com/sciguy-code/lumina) | vector-based image processing engine |
